@@ -1,0 +1,17 @@
+=====================system information====================
+
+hostname
+vbox
+
+current date
+Thu Dec 17 04:41:37 PM UTC 2026
+
+system uptime
+ 16:41:37 up 23 min,  1 user,  load average: 0.00, 0.02, 0.09
+
+kernel information
+Linux vbox 5.14.0-514.el9.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Sep 30 14:56:52 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+
+current user
+root
+

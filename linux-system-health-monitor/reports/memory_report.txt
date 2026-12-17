@@ -1,0 +1,7 @@
+========== MEMORY INFORMATION ==========
+
+               total        used        free      shared  buff/cache   available
+Mem:           1.7Gi       302Mi       1.4Gi       4.0Mi       219Mi       1.4Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+=========================================

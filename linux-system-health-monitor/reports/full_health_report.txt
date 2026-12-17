@@ -1,0 +1,42 @@
+==========================================
+       LINUX SYSTEM HEALTH REPORT
+==========================================
+
+1. DATE AND TIME
+Thu Dec 17 05:15:02 PM UTC 2026
+
+2. HOSTNAME
+vbox
+
+3. SYSTEM UPTIME
+ 17:15:03 up 56 min,  2 users,  load average: 0.07, 0.02, 0.00
+
+4. MEMORY INFORMATION
+               total        used        free      shared  buff/cache   available
+Mem:           1.7Gi       316Mi       1.4Gi       4.0Mi       220Mi       1.4Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+5. DISK INFORMATION
+Filesystem      Size  Used Avail Use% Mounted on
+devtmpfs        4.0M     0  4.0M   0% /dev
+tmpfs           888M     0  888M   0% /dev/shm
+tmpfs           355M  4.9M  350M   2% /run
+/dev/sda2        78G  2.8G   76G   4% /
+/dev/sda1      1014M  242M  773M  24% /boot
+tmpfs           178M     0  178M   0% /run/user/1000
+
+6. TOP CPU-CONSUMING PROCESSES
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.9 175200 17560 ?        Ss   16:18   0:07 /usr/lib/systemd/systemd --switched-root --system --deserialize 31
+root          30  0.1  0.0      0     0 ?        I    16:18   0:04 [kworker/u10:0-xfs-cil/sda2]
+root         509  0.1  0.0      0     0 ?        I<   16:18   0:05 [kworker/1:2H-kblockd]
+root         558  0.1  0.0      0     0 ?        I<   16:18   0:04 [kworker/0:2H-xfs-log/sda2]
+vagrant     6210  0.1  0.4  21636  7864 ?        S    16:22   0:03 sshd: vagrant@pts/0
+vagrant     6417  0.1  0.4  21636  7896 ?        S    16:49   0:01 sshd: vagrant@pts/2
+root        6451  0.1  0.0      0     0 ?        I    16:50   0:02 [kworker/1:3-events]
+root           2  0.0  0.0      0     0 ?        S    16:18   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    16:18   0:00 [pool_workqueue_]
+
+==========================================
+       REPORT GENERATED SUCCESSFULLY
+==========================================
